@@ -2,11 +2,11 @@ Linguine **should** work on all Unix/Linux environments, but production environm
 
 ## Installing Linguine-Node
 
-Refer to the documentation provided by the [linguine-node] (https://github.com/Pastafarians/linguine-node) project under the pastafarians organization. 
+Refer to the documentation provided by the [linguine-node] (https://github.com/Pastafarians/linguine-node/blob/master/README.md) project under the pastafarians organization. 
 
 ## Installing Linguine-Python
 
-Same as the node client, make sure to refer to the [linguine-python documentation](https://github.com/Pastafarians/linguine-node) for installation instructions. 
+Same as the node client, make sure to refer to the [linguine-python documentation](https://github.com/Pastafarians/linguine-python/blob/master/README.md) for installation instructions. 
 
 ## Installing MongoDB
 
