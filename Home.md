@@ -13,7 +13,9 @@ If you are a student looking for help using linguine, [take a look at the usage 
 
 Make sure these are installed before moving forward:
 * [Nodejs 4.0 and up](https://nodejs.org/en/download/)
+  * Not required, but [Node Version Manager (nvm)](https://github.com/creationix/nvm) is useful to manage multiple Node version on your machine
 * [Python 3.4](https://www.python.org/download/releases/3.4.3/)
+  * Python version manager [pyenv](https://github.com/yyuu/pyenv) is quite useful as well, but not required. 
 * [Java 8 JRE](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html)
 
 ## Contributing to Linguine
