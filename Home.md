@@ -11,6 +11,7 @@ If you are a student looking for help using linguine, [take a look at the usage 
 
 #### Setup Prerequisites
 
+Make sure these are installed before moving forward:
 * [Nodejs 4.0 and up](https://nodejs.org/en/download/)
 * [Python 3.4](https://www.python.org/download/releases/3.4.3/)
 * [Java 8 JRE](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html)
