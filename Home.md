@@ -1,4 +1,6 @@
-This wiki serves to describe the setup, deployment, and usage of the linguine application.
+## Linguine - Natural Language Processing Education
+
+This wiki serves to describe the setup, deployment, and usage of the linguine application. Drop us an issue if you believe the docs could use improvement!
 
 ## Usage
 
@@ -21,6 +23,8 @@ Make sure these are installed before moving forward:
 ## Contributing to Linguine
 
 We would love to have developers contribute to the project, both in terms of documentation and source code contributions. Pull requests are informal, with a two developer sign off to ensure quality contributions. Please list any issues in docs or code with relevant tags under the main [linguine issue tracking repository found here](https://github.com/Pastafarians/linguine/issues). 
+
+* [Current pull requests for entire project](https://github.com/pulls?user=Pastafarians)
 
 ## Developer Contacts (May 2016) 
 
