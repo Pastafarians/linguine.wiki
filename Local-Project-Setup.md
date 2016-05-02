@@ -1,15 +1,5 @@
 Linguine **should** work on all Unix/Linux environments, but production environments have only been tested on Linux environments. The Python wrapper for Stanford CoreNLP is not compatible with Windows environments, which prevents operations that require CoreNLP from completing if deployed on Windows systems..
 
-## Dependencies
-
-* Nodejs
-* Npm
-* Python 3.4
-* MongoDB
-* [NLTK Punkt model]
-* Stanford Corenlp 3.6
-* [Java 8 JRE](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html)
-
 ## Installing Linguine-Node
 
 Refer to the documentation provided by the [linguine-node] (https://github.com/Pastafarians/linguine-node) project under the pastafarians organization. 
