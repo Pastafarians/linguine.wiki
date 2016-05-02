@@ -9,6 +9,12 @@ If you are a student looking for help using linguine, [take a look at the usage 
 * In order to deploy to a local machine for development and testing, [follow this guide.](https://github.com/Pastafarians/linguine/wiki/Local-Project-Setup)
 * For Deployment to a production server, [take a look at this guide.](https://github.com/Pastafarians/linguine/wiki/Deployment)
 
+#### Setup Prerequisites
+
+* [Nodejs 4.0 and up](https://nodejs.org/en/download/)
+* [Python 3.4](https://www.python.org/download/releases/3.4.3/)
+* [Java 8 JRE](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html)
+
 ## Contributing to Linguine
 
 We would love to have developers contribute to the project, both in terms of documentation and source code contributions. Pull requests are informal, with a two developer sign off to ensure quality contributions. Please list any issues in docs or code with relevant tags under the main [linguine issue tracking repository found here](https://github.com/Pastafarians/linguine/issues). 
