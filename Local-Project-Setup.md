@@ -1,5 +1,3 @@
-# Deploying Linguine
-
 Linguine **should** work on all Unix/Linux environments, but production environments have only been tested on Linux environments. The Python wrapper for Stanford CoreNLP is not compatible with Windows environments, which prevents operations that require CoreNLP from completing if deployed on Windows systems..
 
 ## Dependencies
