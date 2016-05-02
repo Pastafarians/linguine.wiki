@@ -1,5 +1,3 @@
-## Welcome to the linguine wiki!
-
 This wiki serves to describe the setup, deployment, and usage of the linguine application.
 
 ## Usage
@@ -8,6 +6,16 @@ If you are a student looking for help using linguine, [take a look at the usage 
 
 ## Setup/Deployment
 
-Linguine currently uses systemd and a few light scripts for deployment, which are explained [here](https://github.com/Pastafarians/linguine/wiki/Setup-and-Deployment). The process of deployment is straightforward, but there are some nuances that are outlined in this guide to avoid headaches. 
+* In order to deploy to a local machine for development and testing, [follow this guide.](https://github.com/Pastafarians/linguine/wiki/Local-Project-Setup)
+* For Deployment to a production server, [take a look at this guide.](https://github.com/Pastafarians/linguine/wiki/Deployment)
 
 ## Contributing to Linguine
+
+We would love to have developers contribute to the project, both in terms of documentation and source code contributions. Pull requests are informal, with a two developer sign off to ensure quality contributions. Please list any issues in docs or code with relevant tags under the main [linguine issue tracking repository found here](https://github.com/Pastafarians/linguine/issues). 
+
+## Developer Contacts (May 2016) 
+
+* Justin Peterson [@jmp3833](https://github.com/jmp3833)
+* Keegan Parrotte [@kmp3325](https://github.com/kmp3325)
+* Danielle Gonzalez [@DanielleGonzalez](https://github.com/daniellegonzalez)
+* Jeremy Vasta [@GnosisLord](https://github.com/gnosislord)
