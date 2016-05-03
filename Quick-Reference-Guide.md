@@ -22,7 +22,7 @@
 ![](https://github.com/Pastafarians/linguine/blob/master/images/StepSelectAnalysisType.png)
 ![](https://github.com/Pastafarians/linguine/blob/master/images/StepAnalysisCorpora.png)
 ![](https://github.com/Pastafarians/linguine/blob/master/images/StepSelectPreprocessing.png)
-* Click Creaate Analysis
+* Click Create Analysis
 * Select your analysis type
 * Select your corpus
 * Select preprocessing operations (If none are listed, preprocessing for that analysis type is automatic)
