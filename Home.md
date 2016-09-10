@@ -32,3 +32,4 @@ We would love to have developers contribute to the project, both in terms of doc
 * Keegan Parrotte [@kmp3325](https://github.com/kmp3325)
 * Danielle Gonzalez [@DanielleGonzalez](https://github.com/daniellegonzalez)
 * Jeremy Vasta [@GnosisLord](https://github.com/gnosislord)
+* Ben Meyers [@meyersbs](https://github.com/meyersbs)
