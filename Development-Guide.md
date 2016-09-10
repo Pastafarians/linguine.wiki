@@ -10,8 +10,10 @@ The default corpora that new users will see when logging in for the first time a
 2. On line 32 of this file there is an array of strings:
 
   ``` js
-      var files = ['1928 News article', '2015 News article', 'My Bondage and My Freedom excerpt',
-                   'Romeo and Juliet excerpt', 'The Raven', 'Tom Sawyer excerpt'];
+      var files = ['1928 News article', '2015 News article',
+                   'My Bondage and My Freedom excerpt',
+                   'Romeo and Juliet excerpt', 'The Raven',
+                   'Tom Sawyer excerpt'];
   ```
 
 3. Add the exact filename of your new corpus to this list.
