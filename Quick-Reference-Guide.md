@@ -1,3 +1,5 @@
+<em>Documentation updates in progress as of Sept. 2017.</em>
+
 # Performing an analysis on a new corpus
 
 ### 1. Log into Linguine using your RIT username and password
