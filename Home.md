@@ -28,7 +28,7 @@ Pull requests require review by two developers to ensure quality and accuracy of
 
 ## Prior Development Team (Fall 2015 - Spring 2016)
 
-<b>NOTE:</b> This contact information is no longer valid. Please see [this page](https://github.com/ritlinguine/linguine) for updated contact information.
+<b>NOTE:</b> Please see [this page](https://github.com/ritlinguine/linguine) for updated contact information.
 
 * Justin Peterson [@jmp3833](https://github.com/jmp3833)
 * Keegan Parrotte [@kmp3325](https://github.com/kmp3325)
