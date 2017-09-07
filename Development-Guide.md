@@ -1,3 +1,5 @@
+<em>Documentation updates in progress as of Sept. 2017.</em>
+
 ## Development Guide
 
 This is a guide for adding new functionality to Linguine!
