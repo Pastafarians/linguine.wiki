@@ -1,3 +1,5 @@
+<em>Documentation updates in progress as of Sept. 2017.</em>
+
 ## Linguine - Natural Language Processing Education
 
 This wiki serves to describe the setup, deployment, and usage of the linguine application. Drop us an issue if you believe the docs could use improvement!
