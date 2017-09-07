@@ -26,8 +26,6 @@ Make sure these are installed before moving forward:
 
 Pull requests require review by two developers to ensure quality and accuracy of contributions. Please list any issues in docs or code with relevant tags under the main [linguine issue tracking repository found here](https://github.com/ritlinguine/linguine/issues).
 
-* [Current pull requests for entire project](https://github.com/pulls?user=Pastafarians)
-
 ## Developer Contacts (May 2016)
 
 <b>NOTE:</b> This contact information is no longer valid. Please see [this page](https://github.com/ritlinguine/linguine) for updated contact information.
