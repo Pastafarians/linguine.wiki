@@ -1,3 +1,5 @@
+<em>Documentation updates in progress as of Sept. 2017.</em>
+
 # Logging in
 ![](https://github.com/Pastafarians/linguine/blob/master/images/HomeScreen.PNG)
 * You must be logged into Linguine to access any pages other than the home page.
