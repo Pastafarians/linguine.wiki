@@ -34,6 +34,3 @@ There are many params you can pass to journalctl for more fancy log queries. [He
 
 ## Setup and Deployment
 Just clone and configure an instance of linguine as described in the [local development guide found here.](https://github.com/Pastafarians/linguine/wiki/Local-Project-Setup)
-
-## nlp.rit.edu cridentials
-Ping Justin Peterson @jmp3833 at jmp3833@rit.edu if you need access to deployment creds :) 
