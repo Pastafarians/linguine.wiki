@@ -26,7 +26,7 @@ Make sure these are installed before moving forward:
 
 Pull requests require review by two developers to ensure quality and accuracy of contributions. Please list any issues in docs or code with relevant tags under the main [linguine issue tracking repository found here](https://github.com/ritlinguine/linguine/issues).
 
-## Developer Contacts (May 2016)
+## Prior Development Team (Fall 2015 - Spring 2016)
 
 <b>NOTE:</b> This contact information is no longer valid. Please see [this page](https://github.com/ritlinguine/linguine) for updated contact information.
 
@@ -34,4 +34,3 @@ Pull requests require review by two developers to ensure quality and accuracy of
 * Keegan Parrotte [@kmp3325](https://github.com/kmp3325)
 * Danielle Gonzalez [@DanielleGonzalez](https://github.com/daniellegonzalez)
 * Jeremy Vasta [@GnosisLord](https://github.com/gnosislord)
-* Ben Meyers [@meyersbs](https://github.com/meyersbs)
