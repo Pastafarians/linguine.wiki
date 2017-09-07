@@ -1,4 +1,4 @@
-<em>Documentation updates in progress as of Sept. 2017.</em>
+<b>NOTE:</b> Please see [this page](https://github.com/ritlinguine/linguine) for Linguine's current version.
 
 # Logging in
 ![](https://github.com/Pastafarians/linguine/blob/master/images/HomeScreen.PNG)
