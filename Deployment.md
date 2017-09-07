@@ -1,3 +1,5 @@
+<em>Documentation updates in progress as of Sept. 2017.</em>
+
 Deployment on a server is very similar to deployment on a local machine, but with a few tweaks for enhanced logging and performance. 
 
 ## Environment Variables
