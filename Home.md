@@ -24,7 +24,11 @@ Make sure these are installed before moving forward:
 
 ## Contributing to Linguine
 
-Pull requests require review by two developers to ensure quality and accuracy of contributions. Please list any issues in docs or code with relevant tags under the current [linguine issue tracking repository found here](https://github.com/ritlinguine/linguine/issues).
+Pull requests require review by two developers to ensure quality and accuracy of contributions.
+
+<b>NOTE:</b> Please see [this page](https://github.com/ritlinguine/linguine) for Linguine's current version.
+
+Please list any issues in docs or code with relevant tags under the current [linguine issue tracking repository found here](https://github.com/ritlinguine/linguine/issues).
 
 ## Prior Development Team (Fall 2015 - Spring 2016)
 
