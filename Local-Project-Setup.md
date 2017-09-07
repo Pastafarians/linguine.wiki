@@ -1,4 +1,4 @@
-<em>Documentation updates in progress as of Sept. 2017.</em>
+<b>NOTE:</b> Please see [this page](https://github.com/ritlinguine/linguine) for Linguine's current version.
 
 Linguine **should** work on all Unix/Linux environments, but production environments have only been tested on Linux environments. The Python wrapper for Stanford CoreNLP is not compatible with Windows environments, which prevents operations that require CoreNLP from completing if deployed on Windows systems..
 
