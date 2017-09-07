@@ -24,11 +24,13 @@ Make sure these are installed before moving forward:
 
 ## Contributing to Linguine
 
-We would love to have developers contribute to the project, both in terms of documentation and source code contributions. Pull requests are informal, with a two developer sign off to ensure quality contributions. Please list any issues in docs or code with relevant tags under the main [linguine issue tracking repository found here](https://github.com/Pastafarians/linguine/issues). 
+Pull requests require review by two developers to ensure quality and accuracy of contributions. Please list any issues in docs or code with relevant tags under the main [linguine issue tracking repository found here](https://github.com/ritlinguine/linguine/issues).
 
 * [Current pull requests for entire project](https://github.com/pulls?user=Pastafarians)
 
-## Developer Contacts (May 2016) 
+## Developer Contacts (May 2016)
+
+<b>NOTE:</b> This contact information is no longer valid. Please see [this page](https://github.com/ritlinguine/linguine) for updated contact information.
 
 * Justin Peterson [@jmp3833](https://github.com/jmp3833)
 * Keegan Parrotte [@kmp3325](https://github.com/kmp3325)
